@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="title desc">
+<title id="title">PIXELORA</title><desc id="desc">PIXELORA creative digital studio logo</desc>
+<defs>
+ <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7857FF"/><stop offset="1" stop-color="#31D7E8"/></linearGradient>
+ <linearGradient id="t" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#C9D8F4"/></linearGradient>
+</defs>
+<rect width="900" height="300" rx="38" fill="#101827"/>
+<g transform="translate(55 48)">
+ <path d="M98 0 196 56v112l-98 56L0 168V56Z" fill="none" stroke="url(#g)" stroke-width="13"/>
+ <path d="M98 35 165 74v76l-67 39-67-39V74Z" fill="#7857FF" opacity=".15"/>
+ <path d="M67 151V82h38c25 0 40 13 40 35s-15 34-40 34H91v0" fill="none" stroke="#31D7E8" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+ <circle cx="164" cy="50" r="11" fill="#FF8A6A"/>
+</g>
+<text x="300" y="151" fill="url(#t)" font-family="Poppins, Montserrat, Arial, sans-serif" font-size="92" font-weight="800" letter-spacing="3">PIXELORA</text>
+<text x="306" y="202" fill="#31D7E8" font-family="Arial, sans-serif" font-size="24" letter-spacing="4">YOUR IDEAS, OUR DIGITAL CREATIVITY.</text>
+</svg>
