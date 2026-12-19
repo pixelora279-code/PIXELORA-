@@ -1,10 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="title">
-<title id="title">PIXELORA mark</title>
+<title id="title">PIXELORA gold emblem</title>
 <defs>
- <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7857FF"/><stop offset="1" stop-color="#31D7E8"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0a6"/><stop offset=".48" stop-color="#f5b82e"/><stop offset="1" stop-color="#a96508"/></linearGradient>
+ <linearGradient id="white" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#d9d9df"/></linearGradient>
 </defs>
-<rect x="5" y="5" width="190" height="190" rx="42" fill="#101827"/>
-<path d="M100 19 176 63v88l-76 44-76-44V63Z" fill="none" stroke="url(#g)" stroke-width="9"/>
-<path d="M70 143V57h42c27 0 43 15 43 39s-16 39-43 39H94v8Z" fill="none" stroke="#31D7E8" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="153" cy="48" r="9" fill="#FF8A6A"/>
+<rect x="4" y="4" width="192" height="192" rx="44" fill="#08090d" stroke="url(#gold)" stroke-width="4"/>
+<path d="M49 147V51h58c34 0 55 18 55 47 0 28-21 47-55 47H83v2H49zm34-32h24c14 0 22-6 22-17s-8-17-22-17H83v34z" fill="url(#white)"/>
+<path d="M83 147V115h25c15 0 24-6 24-17 0-7-4-12-10-15 15 1 25 12 25 27 0 23-17 37-45 37H83z" fill="url(#gold)"/>
+<path d="M31 137c24-28 61-42 106-57-26 20-54 36-83 49-10 5-17 8-23 8z" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round"/>
+<g fill="url(#gold)"><rect x="31" y="55" width="10" height="10"/><rect x="43" y="40" width="9" height="9"/><rect x="55" y="58" width="12" height="12"/><rect x="32" y="75" width="11" height="11"/><rect x="58" y="82" width="9" height="9"/></g>
+<path d="M151 28l4 12 12 4-12 4-4 12-4-12-12-4 12-4z" fill="url(#gold)"/>
 </svg>
