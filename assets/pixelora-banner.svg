@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 500">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#20204A"/></linearGradient><linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7857FF"/><stop offset="1" stop-color="#31D7E8"/></linearGradient></defs>
+<rect width="1500" height="500" rx="30" fill="url(#bg)"/>
+<circle cx="1260" cy="100" r="230" fill="#7857FF" opacity=".12"/><circle cx="1350" cy="420" r="240" fill="#31D7E8" opacity=".10"/>
+<path d="M0 410 Q400 250 800 430 T1500 330" fill="none" stroke="url(#a)" stroke-width="3" opacity=".65"/>
+<text x="100" y="215" fill="#F5F7FB" font-family="Arial,sans-serif" font-size="112" font-weight="800" letter-spacing="4">PIXELORA</text>
+<text x="108" y="285" fill="#31D7E8" font-family="Arial,sans-serif" font-size="36" letter-spacing="3">YOUR IDEAS, OUR DIGITAL CREATIVITY.</text>
+<text x="108" y="365" fill="#C9D8F4" font-family="Arial,sans-serif" font-size="27">WEBSITES  •  APPS  •  DESIGN  •  AI  •  CREATIVE MEDIA</text>
+</svg>
