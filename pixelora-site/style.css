@@ -25,3 +25,8 @@
 .pricing-cta{margin-top:22px}
 @media(max-width:850px){.pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:420px){.pricing-grid{gap:9px}.price-card{padding:16px 9px;min-height:140px}.price-card h3{font-size:12px}.price-card strong{font-size:22px}}
+
+/* Official black-and-gold PIXELORA identity */
+.brand-logo{filter:drop-shadow(0 3px 12px #e6ae3b55);}
+.brand>span{color:#fff!important;}
+.brand small{color:#e7bd62!important;}
