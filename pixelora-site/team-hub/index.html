@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08111f"><meta name="description" content="PIXELORA TEAM HUB — مساحة عمل الفريق">
+<title>PIXELORA TEAM HUB</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="authScreen" class="auth-wrap">
+  <div class="auth-card">
+    <div class="brand-mark">P<span>X</span></div>
+    <p class="eyebrow">YOUR IDEAS, OUR DIGITAL CREATIVITY</p>
+    <h1>PIXELORA <em>TEAM HUB</em></h1>
+    <p class="muted">مساحة الفريق لإدارة المشاريع والمهام والنقاط والتواصل.</p>
+    <div class="tabs"><button class="tab active" data-auth="login">تسجيل الدخول</button><button class="tab" data-auth="signup">إنشاء حساب</button></div>
+    <form id="authForm">
+      <label id="nameField" class="hidden">الاسم الكامل<input id="authName" autocomplete="name" placeholder="اسمك كما هو مسجل بالفريق"></label>
+      <label>البريد الإلكتروني<input id="authEmail" type="email" required autocomplete="email" placeholder="name@example.com"></label>
+      <label>كلمة المرور<input id="authPassword" type="password" required minlength="8" autocomplete="current-password" placeholder="8 أحرف على الأقل"></label>
+      <button class="btn primary full" id="authSubmit">دخول إلى مساحة الفريق</button>
+      <p id="authMessage" class="form-message" role="status"></p>
+    </form>
+    <small class="muted">حسابك يجب أن يكون مربوطًا بعضويتك في الفريق حتى تظهر بياناتك.</small>
+  </div>
+</section>
+<div id="appShell" class="shell hidden">
+  <aside class="sidebar">
+    <div class="side-brand"><div class="mini-logo">P<span>X</span></div><div><b>PIXELORA</b><small>TEAM HUB</small></div></div>
+    <div class="profile-chip"><div class="avatar" id="avatar">P</div><div><b id="profileName">عضوة الفريق</b><small id="profileRole">عضوة</small></div></div>
+    <nav class="side-nav">
+      <button class="nav-item active" data-view="overview">▦ <span>الرئيسية</span></button>
+      <button class="nav-item" data-view="tasks">✓ <span>مهامي</span></button>
+      <button class="nav-item" data-view="projects">◈ <span>المشاريع</span></button>
+      <button class="nav-item" data-view="team">♙ <span>الفريق والأقسام</span></button>
+      <button class="nav-item" data-view="points">★ <span>النقاط والترتيب</span></button>
+      <button class="nav-item" data-view="chat">✉ <span>المحادثات</span></button>
+      <button class="nav-item" data-view="notifications">♢ <span>الإشعارات</span><i id="notifCount" class="count hidden">0</i></button>
+      <button class="nav-item owner-only hidden" data-view="admin">⚙ <span>لوحة الإدارة</span></button>
+    </nav>
+    <button id="logoutBtn" class="logout">تسجيل الخروج ↗</button>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><p class="eyebrow">PIXELORA / WORKSPACE</p><h2 id="viewTitle">الرئيسية</h2></div><div class="top-actions"><span id="todayLabel"></span><button id="refreshBtn" class="icon-btn" title="تحديث">↻</button></div></header>
+    <section id="noticeBar" class="notice hidden"></section>
+    <section id="view-overview" class="view active">
+      <div class="welcome"><div><span class="eyebrow">WELCOME BACK</span><h1>أهلًا، <em id="welcomeName">بفريق PIXELORA</em></h1><p>كل مهمة صغيرة بتقربنا من إنجاز أكبر.</p></div><div class="welcome-orb">PX</div></div>
+      <div class="stats-grid"><article class="stat"><span>مهامي المفتوحة</span><b id="statOpen">0</b></article><article class="stat"><span>مهام مكتملة</span><b id="statDone">0</b></article><article class="stat"><span>نقاط هذا الأسبوع</span><b id="statWeek">0</b></article><article class="stat"><span>نقاط هذا الشهر</span><b id="statMonth">0</b></article></div>
+      <div class="content-grid"><article class="panel"><div class="panel-head"><h3>مهامي الحالية</h3><button class="text-btn" data-goto="tasks">عرض الكل ←</button></div><div id="overviewTasks" class="stack"></div></article><article class="panel"><div class="panel-head"><h3>آخر الإشعارات</h3><button class="text-btn" data-goto="notifications">عرض الكل ←</button></div><div id="overviewNotifs" class="stack"></div></article></div>
+      <article class="panel"><div class="panel-head"><h3>مشاريع الفريق النشطة</h3><button class="text-btn" data-goto="projects">عرض المشاريع ←</button></div><div id="overviewProjects" class="project-grid"></div></article>
+    </section>
+    <section id="view-tasks" class="view"><div class="toolbar"><p class="muted">تابعي مهامك وقدمي التسليم للمراجعة.</p><button id="newTaskBtn" class="btn primary manager-only hidden">+ مهمة جديدة</button></div><div id="tasksList" class="stack"></div></section>
+    <section id="view-projects" class="view"><div class="toolbar"><p class="muted">المشاريع الجارية ومهام كل مشروع.</p><button id="newProjectBtn" class="btn primary manager-only hidden">+ مشروع جديد</button></div><div id="projectsList" class="project-grid"></div></section>
+    <section id="view-team" class="view"><p class="muted">عضوات PIXELORA وأقسامهن. يمكنك طلب تغيير قسمك من هنا.</p><div id="teamList" class="team-grid"></div><article class="panel request-panel"><div class="panel-head"><h3>طلب تغيير القسم</h3><span class="tag">يتطلب موافقة نوران</span></div><form id="departmentRequestForm" class="inline-form"><select id="requestedDepartment" required></select><input id="departmentReason" required placeholder="اكتبي سبب طلب التغيير"><button class="btn primary">إرسال الطلب</button></form><div id="myDepartmentRequests" class="stack"></div></article></section>
+    <section id="view-points" class="view"><div class="stats-grid"><article class="stat"><span>نقاط الأسبوع</span><b id="pointsWeek">0</b></article><article class="stat"><span>نقاط الشهر</span><b id="pointsMonth">0</b></article></div><article class="panel"><div class="panel-head"><h3>ترتيب الشهر</h3><span class="tag">يتجدد مع بداية كل شهر</span></div><div id="leaderboard" class="stack"></div></article><article class="panel"><h3>سجل نقاطي</h3><div id="pointsHistory" class="stack"></div></article></section>
+    <section id="view-chat" class="view"><div class="chat-layout"><article class="panel channels"><h3>قنوات الفريق</h3><div id="channelsList"></div><h3 class="mt">رسائل خاصة</h3><select id="dmMember"></select><button id="startDm" class="btn secondary full">فتح محادثة خاصة</button></article><article class="panel chat-panel"><div class="panel-head"><h3 id="chatTitle">شات الفريق</h3></div><div id="messagesList" class="messages"></div><form id="messageForm" class="message-form"><input id="messageInput" placeholder="اكتبي رسالتك..." required maxlength="2000"><button class="btn primary">إرسال</button></form></article></div></section>
+    <section id="view-notifications" class="view"><div id="notificationsList" class="stack"></div></section>
+    <section id="view-admin" class="view"><div class="stats-grid"><article class="stat"><span>طلبات تغيير القسم</span><b id="adminRequestsCount">0</b></article><article class="stat"><span>إجمالي العضوات</span><b id="adminMembersCount">16</b></article><article class="stat"><span>مهام قيد التنفيذ</span><b id="adminActiveTasks">0</b></article></div><article class="panel"><div class="panel-head"><h3>طلبات تغيير الأقسام</h3><span class="tag">موافقتك وحدك مطلوبة</span></div><div id="adminDepartmentRequests" class="stack"></div></article><article class="panel"><h3>تسليمات تحتاج مراجعة</h3><div id="adminSubmissions" class="stack"></div></article><article class="panel"><h3>إدارة المهام</h3><p class="muted">إنشاء المهام وتعيينها للعضوات والمديرات.</p><div id="adminTaskList" class="stack"></div></article></section>
+    <footer>PIXELORA TEAM HUB <span>•</span> Your Ideas, Our Digital Creativity.</footer>
+  </main>
+</div>
+<div id="modal" class="modal hidden"><div class="modal-card"><button id="modalClose" class="modal-close">×</button><div id="modalContent"></div></div></div>
+<script src="config.js"></script><script type="module" src="app.js"></script>
+</body></html>
